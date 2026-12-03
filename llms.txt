@@ -1,0 +1,23 @@
+# Chiral Index Under Noise
+
+> A rank test recovers the latent chiral index of a one-dimensional QCA from a reduced noisy channel on overlapping input and output pairs.
+
+The input cone has four blocked cells. Only two input blocks vary and two output blocks are read, with one block address in common. The other input half stays fixed and independent of the varied state. Unknown linearly invertible preparation on the varied pair and readout on the measured pair are allowed.
+
+## Scientific routes
+
+- [README](README.md) gives the problem, result, resources and navigation.
+- [Model](science/model.md) defines the two overlapping pairs, blocked range and GNVW convention.
+- [Recovery](science/recovery.md) proves the right support algebra survives contraction and gives the rank estimator and conditioning.
+- [Precision](science/precision.md) proves the fixed-dimension minimax law in the reduced interface. Adaptive coherent strategies are covered by its lower bound.
+- [Boundaries](science/boundaries.md) gives the singular-noise obstruction, cross-talk examples, threshold guarantee and scope of the one-cell obstruction.
+- [Related work](references/RELATED_WORK.md) distinguishes noisy-access inference from clean tensor formulas and noisy information currents.
+
+## Study and reproduce
+
+- [Educational bridge](learning/README.md) links Watrous's text to the argument.
+- [Thirty milestones](learning/MILESTONES.md) progress from preliminaries to the rank, precision and identifiability results.
+- [Verification guide](verification/README.md) gives instructions and the scope of finite checks.
+- [Runner](verification/run_all.py) compares the calculations with [recorded values](verification/expected/reduced_transfer.json).
+
+The observable gap in the reduced transfer controls precision. A gap in a single physical noise factor is a different parameter. The model identifies the index of the latent unitary layer and permits an entanglement-breaking measured channel. Noise coupling across the preparation boundary can obscure the latent index.

@@ -1,0 +1,80 @@
+{
+  "factorized_noise": {
+    "gap_lower_bound": 0.01456,
+    "cases": {
+      "identity": {
+        "rank": 4,
+        "index": 1.0,
+        "gap": 0.064466
+      },
+      "right shift": {
+        "rank": 1,
+        "index": 2.0,
+        "gap": 1.11878
+      },
+      "left shift": {
+        "rank": 16,
+        "index": 0.5,
+        "gap": 0.016261
+      },
+      "staggered CNOTs": {
+        "rank": 4,
+        "index": 1.0,
+        "gap": 0.058389
+      }
+    }
+  },
+  "partial_swap": [
+    {
+      "theta": 0.0,
+      "rank": 1,
+      "threshold_rank": 1,
+      "leaked_singular_value": 0.0
+    },
+    {
+      "theta": 0.02,
+      "rank": 4,
+      "threshold_rank": 1,
+      "leaked_singular_value": 0.0004
+    },
+    {
+      "theta": 0.2,
+      "rank": 4,
+      "threshold_rank": 1,
+      "leaked_singular_value": 0.03947
+    },
+    {
+      "theta": 1.570796,
+      "rank": 4,
+      "threshold_rank": 4,
+      "leaked_singular_value": 1.0
+    }
+  ],
+  "depolarizing": [
+    {
+      "weight": 0.0,
+      "identity_rank": 1,
+      "choi_partial_transpose_min": 0.25
+    },
+    {
+      "weight": 0.001,
+      "identity_rank": 4,
+      "choi_partial_transpose_min": 0.24925
+    },
+    {
+      "weight": 0.01,
+      "identity_rank": 4,
+      "choi_partial_transpose_min": 0.2425
+    },
+    {
+      "weight": 0.21,
+      "identity_rank": 4,
+      "choi_partial_transpose_min": 0.0925
+    },
+    {
+      "weight": 0.333333,
+      "identity_rank": 4,
+      "choi_partial_transpose_min": 0.0
+    }
+  ]
+}

@@ -7,8 +7,8 @@ Block the known causal range to nearest-neighbor form. Hold two input blocks at 
 If the reconstructed Heisenberg transfer is $`W`$ and the right output block has Hilbert-space dimension $`d_1`$, the Gross–Nesme–Vogts–Werner index in the convention used here is
 
 ```math
-\operatorname{ind}(\alpha)
-= \frac{d_1}{\sqrt{\operatorname{rank} W}}.
+\mathrm{ind}(\alpha)
+= \frac{d_1}{\sqrt{\mathrm{rank} W}}.
 ```
 
 The clean operator image is a product of two support algebras. Fixing one input half contracts out its support algebra while preserving the entire other one. Invertible preparation and readout maps preserve the resulting rank.
