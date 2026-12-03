@@ -1,6 +1,6 @@
 # Verification
 
-Run from the repository root with Python 3.10 or later.
+Run from the repository root with Python 3.11 or later.
 
 ```bash
 python3 -m pip install -r verification/requirements.txt
