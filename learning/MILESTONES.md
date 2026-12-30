@@ -368,6 +368,8 @@ The [Watrous bridge](README.md) gives the educational source, section mapping an
 
 ### M30 The complete diagnostic
 
+**Application.** Expand a reported principal minor by subsets. Identify the invertible operation on moment lists and show why a rank invariant alone is insufficient. [Check the argument](../science/noisy-snapshots.md).
+
 **Central question.** Given a new experiment, when can we report its latent chiral index?
 
 **Understanding target.** Check locality, the partition and the noise model. Assemble the measured transfer, identify the rank with its accuracy assumptions, map to the index, and state the resources and inconclusive cases.

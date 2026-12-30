@@ -33,3 +33,7 @@ Exact rank is a statement about ideal process data. With finite data, the lowest
 Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§2.2 and 3.3 alongside the existing milestones. Contract the three signed Pauli correlations with a Bell projector. Derive 7/16 and compare rank recovery with detecting a small deficit in many window tests.
 
 [Work through the argument](../science/hidden-replacements.md).
+
+## Unknown binary errors in occupation snapshots
+
+Read J. K. Asbóth, L. Oroszlány and A. Pályi, [*A Short Course on Topological Insulators*](https://arxiv.org/pdf/1509.02295), Chapter 2, especially Eq. (2.62). Expand a reported principal minor by subsets. Identify the invertible operation on moment lists and show why a rank invariant alone is insufficient. Then follow the [joint argument](../science/noisy-snapshots.md).
