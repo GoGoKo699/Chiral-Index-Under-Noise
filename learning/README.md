@@ -27,3 +27,9 @@ For an observable of the output pair, pull it back through the output noise and 
 For qubits, the physical right shift reads both observed qubits from the held pair. Its reduced channel has rank 1 and index 2 in the convention used here. The identity reads one held qubit and one varied qubit, giving rank 4 and index 1. The physical left shift reads both varied qubits, giving rank 16 and index $`1/2`$. The same ranks hold with the specified invertible noise. You can reproduce them in [the verification examples](../verification/README.md).
 
 Exact rank is a statement about ideal process data. With finite data, the lowest nonzero singular value limits how well a rank can be certified. Start with [the 30 milestones](MILESTONES.md) to connect this example to the full result, or go directly to the [model](../science/model.md), [precision law](../science/precision.md), and [access limits](../science/boundaries.md).
+
+## A noisy shift without visible flags
+
+Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§2.2 and 3.3 alongside the existing milestones. Contract the three signed Pauli correlations with a Bell projector. Derive 7/16 and compare rank recovery with detecting a small deficit in many window tests.
+
+[Work through the argument](../science/hidden-replacements.md).

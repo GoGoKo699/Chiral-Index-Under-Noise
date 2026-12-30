@@ -43,6 +43,14 @@ python3 verification/run_all.py
 
 The [verification guide](verification/README.md) describes the two shift directions, identity and staggered CNOT checks, the entanglement-breaking examples, and the partial-SWAP test.
 
+## A noisy shift without visible flags
+
+With independent replacement by I/2 at rate 3/4, depth at fixed half-diamond error in (0,1) is asymptotic to ln(n)/ln(7).
+
+The noisy Pauli transfer identifies a Bell statistic for the averaged channel and separates exact index recovery from simulation cost. See also [Quantum-Shift-Erasure-Depth](https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth). The moving cut bounds transfer through a clean interval and a reverse SWAP sequence implements short runs.
+
+[Result and argument](science/hidden-replacements.md)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

@@ -21,3 +21,6 @@ The input cone has four blocked cells. Only two input blocks vary and two output
 - [Runner](verification/run_all.py) compares the calculations with [recorded values](verification/expected/reduced_transfer.json).
 
 The observable gap in the reduced transfer controls precision. A gap in a single physical noise factor is a different parameter. The model identifies the index of the latent unitary layer and permits an entanglement-breaking measured channel. Noise coupling across the preparation boundary can obscure the latent index.
+
+A noisy shift without visible flags — science/hidden-replacements.md
+With independent replacement by I/2 at rate 3/4, depth at fixed half-diamond error in (0,1) is asymptotic to ln(n)/ln(7).
