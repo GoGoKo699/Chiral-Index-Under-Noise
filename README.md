@@ -51,6 +51,12 @@ The noisy Pauli transfer identifies a Bell statistic for the averaged channel an
 
 [Result and argument](science/hidden-replacements.md)
 
+## Unknown binary errors in occupation snapshots
+
+All orbital-resolved finite laws still determine the absolute Chern number of a gapped finite-range two-band model with one filled band. Independent positive-contrast readout may be uncalibrated but must repeat by orbital type.
+
+[Derivation](science/noisy-snapshots.md) · [Chern-Number-from-Snapshots](https://github.com/GoGoKo699/Chern-Number-from-Snapshots)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
